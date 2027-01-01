@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4"
 # Modern asset pipeline (serves CSS, images and the small amount of JS this app uses)
 gem "propshaft"
 # PostgreSQL (Heroku Postgres)
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 # Web server
 gem "puma", ">= 6.0"
 # Faster boot
